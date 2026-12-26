@@ -1,0 +1,4 @@
+def calculate_discount(price, percent, items=[]):
+    discounted = price - (price * percent / 100)
+    per_item = discounted / len(items)
+    return per_item
